@@ -1,1 +1,1 @@
-Welcome to the MBProgressHUD wiki!
+[Change-log](https://github.com/matej/MBProgressHUD/wiki/Change-log)
