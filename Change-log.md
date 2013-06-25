@@ -1,3 +1,8 @@
+**Version 0.7** @ 25.06.13
+
+- Added horizontal bar mode. ([jjxtra](https://github.com/jjxtra)).
+- CI integration
+
 **Version 0.6** @ 13.03.13
 
 - Full cocoapods support.
@@ -26,8 +31,8 @@ IMPORTANT: Requires LLVM 3+.
 **Version 0.4** @ 25.07.10
 
 - Different animation modes. Default set to zoom.
-- Class convenience methods (tadelv - http://github.com/tadelv).
-- Autorotation when added to a UIWindow (wuf810 - http://github.com/wuf810).
+- Class convenience methods ([tadelv](http://github.com/tadelv)).
+- Autorotation when added to a UIWindow ([wuf810](http://github.com/wuf810)).
 - Extended demo app. 
 - Several smaller fixes.
 
