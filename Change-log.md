@@ -1,7 +1,11 @@
+**Version 0.8** @ 19.09.13
+
+- iOS 7 compatibility and some bug fixes.
+
 **Version 0.7** @ 25.06.13
 
 - Added horizontal bar mode. ([jjxtra](https://github.com/jjxtra)).
-- CI integration
+- CI integration.
 
 **Version 0.6** @ 13.03.13
 
