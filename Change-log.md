@@ -1,3 +1,10 @@
+**Version 0.9** @ 12.08.14
+
+ - iOS 8 compatibility and some bug fixes.
+ - Additional iOS 7 / iOS 8 styling enhancements. 
+ - Improved 64bit support. 
+ - Demo modernization. 
+
 **Version 0.8** @ 19.09.13
 
 - iOS 7 compatibility and some bug fixes.
