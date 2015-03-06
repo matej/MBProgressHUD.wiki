@@ -1,3 +1,8 @@
+**Version 0.9.1** @ 06.03.15
+
+ - Bug-fixes
+ - Modernization
+
 **Version 0.9** @ 12.08.14
 
  - iOS 8 compatibility and some bug fixes.
