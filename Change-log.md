@@ -1,3 +1,10 @@
+**Version 0.9.2** @ 22.12.15
+
+ - Timer improvements
+ - Additional assertions 
+ - Added a framework target
+ - Tint progress tint color enhancements
+
 **Version 0.9.1** @ 06.03.15
 
  - Bug-fixes
