@@ -1,3 +1,25 @@
+**Version 1.1.0** @ 12.11.17
+
+ - tvOS framework
+ - Blur style configuration
+ - Readme improvements
+ - Simplified drawing code
+ - Xcode 9 and iOS 11 updates
+ - HUD show/hide race fixes
+ - Bug-fixes
+ 
+ 
+**Version 1.0.0** @ 17.06.17
+
+ - New UI
+ - Cleaner API with deprecations for some older calls
+ - Auto Layout
+ - NSProgress support
+ - tvOS support
+ - Support for an action button
+ - Motion effects
+ - Tests
+
 **Version 0.9.2** @ 22.12.15
 
  - Timer improvements
